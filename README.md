@@ -1,15 +1,15 @@
 # 游戏简中汉化
 
-这里收录了四款游戏的简体中文译稿和补丁工具。**不提供游戏本体**，请自备对应版本的原作。译稿含成人内容和剧情剧透。
+这里是收录个人游玩时自用的的简体中文译稿和直装补丁仓库。全部项目均**有使用AI辅助**汉化，**不提供游戏本体**，请自备对应版本的原作。译稿含成人内容和剧情剧透。
 
 | 游戏 | 适用版本 | 汉化内容 |
 | --- | --- | --- |
 | [触手少女狩猎 ～废校狂欢～](https://github.com/MysaDC/i18n-cthuhunt) | CthuHunt · Windows 1.0.0 | 标题、剧情、结局、强化与回想、动态计数栏、五页键鼠及手柄图解 |
 | [莱蒂西娅的堕落](https://github.com/MysaDC/i18n-corruption-of-laetitia) | Corruption of Laetitia · RPG Maker VX Ace | 剧情、任务、战棋、菜单、物品、书籍与图鉴，含英文旧存档适配 |
-| [Corruption of Champions · Xianxia Streamline](https://github.com/MysaDC/i18n-cocx-streamline) | Streamline v3 | 纯汉化与附加修改版共用译稿；部分支线与动态文本仍有英文 |
+| [Corruption of Champions · Xianxia Streamline (WIP)](https://github.com/MysaDC/i18n-cocx-streamline) | Streamline v3 | 纯汉化与附加修改版共用译稿；部分支线与动态文本仍有英文 目前处于未完工状态 |
 | [乖乖女学坏记](https://github.com/MysaDC/i18n-good-girl-gone-bad) | Good Girl Gone Bad · Windows 1.2 | 主篇、分支、结局、贾丝敏 DLC、菜单、选项与图中文字 |
 
-本项目由 MysaDC 个人维护，不接收 PR。发现错字或漏译，请在对应游戏的仓库提 Issue。
+本项目由个人维护，不接收 PR。发现错字或漏译，请在对应游戏的仓库提 Issue。
 
 ## 获取译稿
 
