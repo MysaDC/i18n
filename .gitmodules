@@ -1,0 +1,12 @@
+[submodule "cthuhunt"]
+	path = cthuhunt
+	url = https://github.com/MysaDC/i18n-cthuhunt.git
+[submodule "corruption-of-laetitia"]
+	path = corruption-of-laetitia
+	url = https://github.com/MysaDC/i18n-corruption-of-laetitia.git
+[submodule "cocx-streamline"]
+	path = cocx-streamline
+	url = https://github.com/MysaDC/i18n-cocx-streamline.git
+[submodule "good-girl-gone-bad"]
+	path = good-girl-gone-bad
+	url = https://github.com/MysaDC/i18n-good-girl-gone-bad.git
