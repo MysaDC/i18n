@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [触手少女狩猎 ～废校狂欢～](https://github.com/MysaDC/i18n-cthuhunt) | CthuHunt · Windows 1.0.0 | 标题、剧情、结局、强化与回想、动态计数栏、五页键鼠及手柄图解 |
 | [莱蒂西娅的堕落](https://github.com/MysaDC/i18n-corruption-of-laetitia) | Corruption of Laetitia · RPG Maker VX Ace | 剧情、任务、战棋、菜单、物品、书籍与图鉴，含英文旧存档适配 |
-| [Corruption of Champions · Xianxia Streamline (WIP)](https://github.com/MysaDC/i18n-cocx-streamline) | Streamline v3 | 纯汉化与附加修改版共用译稿；部分支线与动态文本仍有英文 目前处于未完工状态 |
+| [Corruption of Champions · Xianxia Streamline (WIP)](https://github.com/MysaDC/i18n-cocx-streamline) | Streamline v3 | 纯汉化与附加修改版共用译稿，覆盖系统界面、物品、战斗及 129,354 条游玩场景文本；部分支线保留英文。[汉化进度](https://github.com/MysaDC/i18n-cocx-streamline#汉化进度) |
 | [乖乖女学坏记](https://github.com/MysaDC/i18n-good-girl-gone-bad) | Good Girl Gone Bad · Windows 1.2 | 主篇、分支、结局、贾丝敏 DLC、菜单、选项与图中文字 |
 
 本项目由个人维护，不接收 PR。发现错字或漏译，请在对应游戏的仓库提 Issue。
